@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "8877627080",
+    "project_id": "mywarisan-2026",
+    "storage_bucket": "mywarisan-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8877627080:android:67a04cc04f9b74be9d77fd",
+        "android_client_info": {
+          "package_name": "com.example.mywarisan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "8877627080-ndc359bged1e4actp1lkhgb687bd6h8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN0Gw31CzUjl5jGZMKj_ALP3uuzmALniI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "8877627080-ndc359bged1e4actp1lkhgb687bd6h8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8877627080:android:0c7fb6065cb5b5369d77fd",
+        "android_client_info": {
+          "package_name": "com.mywarisan.mywarisan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "8877627080-ndc359bged1e4actp1lkhgb687bd6h8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN0Gw31CzUjl5jGZMKj_ALP3uuzmALniI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "8877627080-ndc359bged1e4actp1lkhgb687bd6h8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
